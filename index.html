@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EVAN THE DRAGON 🐉 | The Only Dragon With Six Packs</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#fff;font-family:Arial,sans-serif}
+.page{display:none;padding:90px 20px 40px;min-height:100vh}
+.page.active{display:block}
+nav{position:fixed;top:0;left:0;right:0;background:#000;border-bottom:2px solid #ffcc00;padding:12px 10px;display:flex;gap:6px;overflow-x:auto;z-index:100;white-space:nowrap}
+nav button{background:#222;color:#fff;border:1px solid #444;padding:9px 13px;border-radius:50px;font-weight:bold;cursor:pointer;font-size:13px}
+nav button.active{background:#ffcc00;color:#000}
+.center{max-width:700px;margin:auto;text-align:center}
+.card{background:#111;border:1px solid #333;border-radius:20px;padding:20px;margin:14px 0;text-align:left}
+.card h3{margin-bottom:6px}
+.card p{color:#bbb;line-height:1.6}
+.card.done{border-color:#00ff88;background:#0a1a10}
+img{width:100%;border-radius:20px;margin:12px 0;object-fit:cover;height:220px}
+.btn{background:#25D366;color:#fff;padding:15px 26px;border-radius:50px;font-weight:bold;text-decoration:none;display:inline-block;margin:8px 4px}
+.btn2{background:#fff;color:#000;padding:15px 26px;border-radius:50px;font-weight:bold;text-decoration:none;display:inline-block;margin:8px 4px}
+.btnGold{background:#ffcc00;color:#000;padding:15px 26px;border-radius:50px;font-weight:bold;text-decoration:none;display:inline-block;margin:8px 4px}
+input[type=checkbox]{width:26px;height:26px;accent-color:#00ff88}
+label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;line-height:1.5}
+.progress{background:#222;height:20px;border-radius:20px;overflow:hidden;margin:15px 0}
+.bar{height:100%;width:0%;transition:.5s}
+input,textarea{width:100%;padding:12px;margin:8px 0;border-radius:12px;background:#222;color:#fff;border:1px solid #444}
+h1{font-size:42px;line-height:1.05;margin:12px 0}
+/* THEMES */
+.t-home{background:#000}.t-home .card{border-color:#ffcc00}.t-home h1 span,.t-home .acc{color:#ffcc00}
+.t-d1{background:#001020}.t-d1 .card{border-color:#00aaff}.t-d1 h1 span,.t-d1 .acc{color:#00aaff}.t-d1 .bar{background:#00aaff}
+.t-d2{background:#001a00}.t-d2 .card{border-color:#00ff88}.t-d2 h1 span,.t-d2 .acc{color:#00ff88}.t-d2 .bar{background:#00ff88}
+.t-d3{background:#1a0000}.t-d3 .card{border-color:#ff1e00}.t-d3 h1 span,.t-d3 .acc{color:#ff1e00}.t-d3 .bar{background:#ff1e00}
+.t-d4{background:#001a2a}.t-d4 .card{border-color:#00ccff}.t-d4 h1 span,.t-d4 .acc{color:#00ccff}.t-d4 .bar{background:#00ccff}
+.t-d5{background:#1a0a00}.t-d5 .card{border-color:#ff6a00}.t-d5 h1 span,.t-d5 .acc{color:#ff6a00}.t-d5 .bar{background:#ff6a00}
+.t-d6{background:#10001a}.t-d6 .card{border-color:#a855f7}.t-d6 h1 span,.t-d6 .acc{color:#a855f7}.t-d6 .bar{background:#a855f7}
+.t-d7{background:#000}.t-d7 .card{border-color:#ffcc00}.t-d7 h1 span,.t-d7 .acc{color:#ffcc00}.t-d7 .bar{background:#ffcc00}
+.goldBox{background:linear-gradient(135deg,#ffcc00,#ff9900);color:#000;border-radius:20px;padding:25px;text-align:center}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+<button onclick="showPage('home',this)" class="active">🏠 HOME</button>
+<button onclick="showPage('d1',this)">DAY 1</button>
+<button onclick="showPage('d2',this)">DAY 2</button>
+<button onclick="showPage('d3',this)">DAY 3</button>
+<button onclick="showPage('d4',this)">DAY 4</button>
+<button onclick="showPage('d5',this)">DAY 5</button>
+<button onclick="showPage('d6',this)">DAY 6</button>
+<button onclick="showPage('d7',this)">DAY 7 👑</button>
+</nav>
+
+<!-- ============ HOME ============ -->
+<div id="home" class="page active t-home"><div class="center">
+<p style="background:#ffcc00;color:#000;display:inline-block;padding:8px 18px;border-radius:50px;font-weight:bold;">👑 ALL HAIL EVAN THE DRAGON</p>
+<h1>TRANSFORM YOUR BODY.<br><span>TRANSFORM YOUR LIFE.</span></h1>
+<p class="acc" style="font-weight:bold;letter-spacing:2px;">THE ONLY DRAGON WITH SIX PACKS 🐉</p>
+<img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=900" style="border:2px solid #ffcc00;">
+<p style="color:#ccc;line-height:1.6;">Everyone wants to be something. I chose to be a Dragon. Not born strong. Built strong. Rep by rep. Pain by pain. Now I will build YOU.</p>
+<div class="card" style="text-align:center;">🔥 <b style="color:#ffcc00;">1 WEEK AND YOUR BODY IS ALREADY IMPROVED.</b><br><span style="color:#ccc;">Just 1 week with Evan The Dragon. That's all I need.</span></div>
+<a class="btn" href="#" onclick="showPage('d1',document.querySelectorAll('nav button')[1]);return false;">START MY 7 DAYS FREE →</a>
+<h2 style="margin-top:30px;">ABOUT US</h2><p style="color:#aaa;line-height:1.7;margin:10px 0;">Evan The Dragon is not just a gym. It's a movement born in Mombasa, Kenya — for everyone tired of feeling weak, tired of starting and quitting. Mission: Help every person transform body, build discipline, become confident.</p>
+<img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800" style="border:2px solid #ffcc00;">
+<h2>Services</h2>
+<div class="card"><h3 style="color:#ffcc00;">🏋️ STRENGTH TRAINING</h3><p>Chest, arms, legs, back, core — full Dragon body program. Home or gym.</p></div>
+<div class="card"><h3 style="color:#ffcc00;">👑 PERSONAL COACHING</h3><p>1-on-1 with Evan. Food, training, mindset — custom for YOUR body.</p></div>
+<div class="card"><h3 style="color:#ffcc00;">🔥 7-DAY DRAGON CHALLENGE</h3><p>20 mins a day. Day 1 to Day 7. Perfect for beginners.</p></div>
+<h2>Membership Plans</h2>
+<div class="card"><h3 style="color:#ffcc00;">🥚 BASIC - KSh 1,500 / month</h3><p>✅ Access to gym equipment ✅ Workout guide ✅ Dragon Army</p><a class="btn" href="https://wa.me/254746432195?text=Hi Dragon! I want BASIC">JOIN BASIC →</a></div>
+<div class="card"><h3 style="color:#ffcc00;">🔥 BABY DRAGON - KSh 3,000 / month</h3><p>✅ BASIC + Personal coaching + Custom meal + Daily check-in</p><a class="btn" href="https://wa.me/254746432195?text=Hi Dragon! I want BABY DRAGON">JOIN BABY DRAGON →</a></div>
+<div class="card"><h3 style="color:#ffcc00;">🐉 FULL DRAGON VIP - KSh 5,000 / month</h3><p>✅ VIP 1-on-1 + Full transformation + Photoshoot</p><a class="btn" href="https://wa.me/254746432195?text=Hi Dragon! I want VIP">JOIN VIP →</a></div>
+<h2>Contact The Dragon</h2><p>📞 0746 432 195<br>📧 evancenyakindah@gmail.com</p>
+<a class="btn" href="https://wa.me/254746432195?text=Hi Dragon! I want to join!">CHAT ON WHATSAPP →</a>
+<a class="btn2" href="#" onclick="showPage('d1',document.querySelectorAll('nav button')[1]);return false;">START DAY 1 →</a>
+<p style="color:#777;font-size:13px;margin-top:20px;">© 2026 EVAN THE DRAGON 🐉 Mombasa, Kenya</p>
+</div></div>
+
+<!-- ============ DAY 1 ============ -->
+<div id="d1" class="page t-d1"><div class="center"><h1>DAY 1<br><span>AWAKEN 🌅</span></h1><p>The Dragon Wakes Up. 20 mins only.</p><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800" style="border:2px solid #00aaff;"><div class="progress"><div class="bar" id="bar-d1"></div></div><p id="prog-d1">Progress: 0 / 5 Done</p></div><div style="max-width:700px;margin:auto;">
+<div class="card" id="d1c1"><label><input type="checkbox" onchange="checkDay('d1')"> <div><b>1. WARM-UP 3 Mins</b><p>March 1 min + Arm circles + Neck rolls</p></div></label></div>
+<div class="card" id="d1c2"><label><input type="checkbox" onchange="checkDay('d1')"> <div><b>2. WALL PUSH-UPS 10 Reps</b><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800" style="height:160px;"><p>Stand 1 step from wall, push. Every Dragon starts here.</p></div></label></div>
+<div class="card" id="d1c3"><label><input type="checkbox" onchange="checkDay('d1')"> <div><b>3. SQUATS 12 Reps</b><img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=800" style="height:160px;"><p>Feet shoulder-width, sit like chair.</p></div></label></div>
+<div class="card" id="d1c4"><label><input type="checkbox" onchange="checkDay('d1')"> <div><b>4. PLANK 20 Sec</b><p>Elbows on floor, body straight. Breathe.</p></div></label></div>
+<div class="card" id="d1c5"><label><input type="checkbox" onchange="checkDay('d1')"> <div><b>5. COOL DOWN 5 Mins</b><p>Stretch + Deep breathing. DONE. You're a Dragon.</p></div></label></div>
+<div class="card"><h3>🍽️ DAY 1 FOOD</h3><p>Morning: 2 eggs + bread + water | Lunch: Ugali/Rice + beans/chicken + cabbage | Before: Banana | After: Milk + eggs | Water: 5 glasses. No soda.</p></div>
+<div style="text-align:center;"><p id="finish-d1" style="display:none;color:#00ff88;font-weight:bold;">🎉 DAY 1 COMPLETE!</p><a class="btn" href="https://wa.me/254746432195?text=Dragon, Day 1 DONE">SEND TO EVAN →</a><a class="btn2" href="#" onclick="showPage('d2',document.querySelectorAll('nav button')[2]);return false;">DAY 2 →</a></div></div></div>
+
+<!-- ============ DAY 2 ============ -->
+<div id="d2" class="page t-d2"><div class="center"><h1>DAY 2<br><span>LEGS OF A DRAGON 🦵</span></h1><p>If your legs shake, the Dragon is working.</p><img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=800" style="border:2px solid #00ff88;"><div class="progress"><div class="bar" id="bar-d2"></div></div><p id="prog-d2">Progress: 0 / 5 Done</p></div><div style="max-width:700px;margin:auto;">
+<div class="card" id="d2c1"><label><input type="checkbox" onchange="checkDay('d2')"> <div><b>1. WARM-UP - Leg Swings + Hip Circles 3 Mins</b></div></label></div>
+<div class="card" id="d2c2"><label><input type="checkbox" onchange="checkDay('d2')"> <div><b>2. SQUATS 15 Reps</b><img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=800" style="height:160px;"><p>Yesterday 12, today 15. Growing!</p></div></label></div>
+<div class="card" id="d2c3"><label><input type="checkbox" onchange="checkDay('d2')"> <div><b>3. LUNGES 8 Each Leg</b><img src="https://images.unsplash.com/photo-1434608519344-49d77a699e1d?w=800" style="height:160px;"><p>Step forward, back knee almost touches floor.</p></div></label></div>
+<div class="card" id="d2c4"><label><input type="checkbox" onchange="checkDay('d2')"> <div><b>4. CALF RAISES 20 + WALL SIT 25 Sec</b></div></label></div>
+<div class="card" id="d2c5"><label><input type="checkbox" onchange="checkDay('d2')"> <div><b>5. COOL DOWN - Stretch Legs</b></div></label></div>
+<div class="card"><h3>🍽️ DAY 2 FOOD</h3><p>Morning: 2 eggs + banana | Lunch: Rice + chicken + spinach | After: Milk + eggs | Water: 6 glasses. No soda.</p></div>
+<div style="text-align:center;"><p id="finish-d2" style="display:none;color:#00ff88;font-weight:bold;">🎉 DAY 2 COMPLETE! Dragon Legs!</p><a class="btn" href="https://wa.me/254746432195?text=Dragon, Day 2 DONE">SEND TO EVAN →</a><a class="btn2" href="#" onclick="showPage('d3',document.querySelectorAll('nav button')[3]);return false;">DAY 3 →</a></div></div></div>
+
+<!-- ============ DAY 3 ============ -->
+<div id="d3" class="page t-d3"><div class="center"><h1>DAY 3<br><span>FIRE CORE 🔥</span></h1><p>The Six-Pack Starts Here.</p><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800" style="border:2px solid #ff1e00;"><div class="progress"><div class="bar" id="bar-d3"></div></div><p id="prog-d3">Progress: 0 / 5 Done</p></div><div style="max-width:700px;margin:auto;">
+<div class="card" id="d3c1"><label><input type="checkbox" onchange="checkDay('d3')"> <div><b>1. WARM-UP - Torso Twists 1 Min</b></div></label></div>
+<div class="card" id="d3c2"><label><input type="checkbox" onchange="checkDay('d3')"> <div><b>2. CRUNCHES 15 Reps</b><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800" style="height:160px;"><p>Lift shoulders, squeeze belly. Slow!</p></div></label></div>
+<div class="card" id="d3c3"><label><input type="checkbox" onchange="checkDay('d3')"> <div><b>3. LEG RAISES 10 Reps</b><p>Lift legs up, lower slowly.</p></div></label></div>
+<div class="card" id="d3c4"><label><input type="checkbox" onchange="checkDay('d3')"> <div><b>4. BICYCLE CRUNCHES 10 Each + PLANK 30 Sec</b></div></label></div>
+<div class="card" id="d3c5"><label><input type="checkbox" onchange="checkDay('d3')"> <div><b>5. COOL DOWN - Cobra Stretch</b></div></label></div>
+<div class="card"><h3>🍽️ DAY 3 FOOD - Six-Pack Food</h3><p>Morning: Eggs + avocado | Lunch: Ugali small + chicken + cabbage | After: Milk + groundnuts | Water: 6-7 glasses. NO soda - sugar hides six-pack.</p></div>
+<div style="text-align:center;"><p id="finish-d3" style="display:none;color:#00ff88;font-weight:bold;">🎉 DAY 3 COMPLETE! Core On Fire!</p><a class="btn" href="https://wa.me/254746432195?text=Dragon, Day 3 DONE">SEND TO EVAN →</a><a class="btn2" href="#" onclick="showPage('d4',document.querySelectorAll('nav button')[4]);return false;">DAY 4 →</a></div></div></div>
+
+<!-- ============ DAY 4 ============ -->
+<div id="d4" class="page t-d4"><div class="center"><h1>DAY 4<br><span>REST + WATER 💧</span></h1><p>Dragons Rest To Grow Stronger.</p><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800" style="border:2px solid #00ccff;"><div class="progress"><div class="bar" id="bar-d4"></div></div><p id="prog-d4">Progress: 0 / 5 Done</p></div><div style="max-width:700px;margin:auto;">
+<div class="card" id="d4c1"><label><input type="checkbox" onchange="checkDay('d4')"> <div><b>1. LIGHT WALK 15 Mins</b><p>Not running. Just walk + breathe.</p></div></label></div>
+<div class="card" id="d4c2"><label><input type="checkbox" onchange="checkDay('d4')"> <div><b>2. FULL STRETCH 10 Mins</b><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800" style="height:160px;"></div></label></div>
+<div class="card" id="d4c3"><label><input type="checkbox" onchange="checkDay('d4')"> <div><b>3. WATER CHALLENGE - 8 Glasses</b><p>Water = Recovery. No soda.</p></div></label></div>
+<div class="card" id="d4c4"><label><input type="checkbox" onchange="checkDay('d4')"> <div><b>4. EAT CLEAN + SLEEP EARLY 7-8 Hours</b></div></label></div>
+<div class="card" id="d4c5"><label><input type="checkbox" onchange="checkDay('d4')"> <div><b>5. WRITE YOUR WHY - "I am doing this because ___"</b></div></label></div>
+<div class="card"><h3>💧 DAY 4 FOOD</h3><p>Morning: Eggs + banana + 2 water | Lunch: Rice + beans/chicken + spinach | Snack: Groundnuts + orange | Dinner: Light soup | Water: 8 glasses.</p></div>
+<div style="text-align:center;"><p id="finish-d4" style="display:none;color:#00ff88;font-weight:bold;">🎉 DAY 4 COMPLETE!</p><a class="btn" href="https://wa.me/254746432195?text=Dragon, Day 4 DONE">SEND TO EVAN →</a><a class="btn2" href="#" onclick="showPage('d5',document.querySelectorAll('nav button')[5]);return false;">DAY 5 →</a></div></div></div>
+
+<!-- ============ DAY 5 ============ -->
+<div id="d5" class="page t-d5"><div class="center"><h1>DAY 5<br><span>FULL DRAGON 🐉</span></h1><p>Today You Do EVERYTHING Together.</p><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800" style="border:2px solid #ff6a00;"><div class="progress"><div class="bar" id="bar-d5"></div></div><p id="prog-d5">Progress: 0 / 5 Done</p></div><div style="max-width:700px;margin:auto;">
+<div class="card" id="d5c1"><label><input type="checkbox" onchange="checkDay('d5')"> <div><b>1. WARM-UP 3 Mins</b></div></label></div>
+<div class="card" id="d5c2"><label><input type="checkbox" onchange="checkDay('d5')"> <div><b>2. PUSH-UPS 12 + SQUATS 20</b><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800" style="height:160px;"></div></label></div>
+<div class="card" id="d5c3"><label><input type="checkbox" onchange="checkDay('d5')"> <div><b>3. LUNGES 10 Each + CRUNCHES 20</b></div></label></div>
+<div class="card" id="d5c4"><label><input type="checkbox" onchange="checkDay('d5')"> <div><b>4. PLANK 40 Sec + MOUNTAIN CLIMBERS 30</b></div></label></div>
+<div class="card" id="d5c5"><label><input type="checkbox" onchange="checkDay('d5')"> <div><b>5. COOL DOWN</b></div></label></div>
+<div class="card"><h3>🍽️ DAY 5 FOOD</h3><p>Morning: 3 eggs + bread + banana | Lunch: Rice + chicken + avocado | After: Milk + 3 eggs | Water: 7 glasses.</p></div>
+<div style="text-align:center;"><p id="finish-d5" style="display:none;color:#00ff88;font-weight:bold;">🎉 DAY 5 COMPLETE! Full Dragon!</p><a class="btn" href="https://wa.me/254746432195?text=Dragon, Day 5 DONE">SEND TO EVAN →</a><a class="btn2" href="#" onclick="showPage('d6',document.querySelectorAll('nav button')[6]);return false;">DAY 6 →</a></div></div></div>
+
+<!-- ============ DAY 6 ============ -->
+<div id="d6" class="page t-d6"><div class="center"><h1>DAY 6<br><span>BEAST MODE 🦍</span></h1><p>Beat The You From Day 1.</p><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800" style="border:2px solid #a855f7;"><div class="progress"><div class="bar" id="bar-d6"></div></div><p id="prog-d6">Progress: 0 / 5 Done</p></div><div style="max-width:700px;margin:auto;">
+<div class="card" id="d6c1"><label><input type="checkbox" onchange="checkDay('d6')"> <div><b>1. WARM-UP - Jumping Jacks 20</b></div></label></div>
+<div class="card" id="d6c2"><label><input type="checkbox" onchange="checkDay('d6')"> <div><b>2. BEAST PUSH-UPS 15 Reps - Beat Day 1!</b><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800" style="height:160px;"></div></label></div>
+<div class="card" id="d6c3"><label><input type="checkbox" onchange="checkDay('d6')"> <div><b>3. SQUATS 25 + BURPEES 8</b></div></label></div>
+<div class="card" id="d6c4"><label><input type="checkbox" onchange="checkDay('d6')"> <div><b>4. PLANK 50 Sec - New Record!</b></div></label></div>
+<div class="card" id="d6c5"><label><input type="checkbox" onchange="checkDay('d6')"> <div><b>5. COOL DOWN - Say "I Am A Beast"</b></div></label></div>
+<div class="card"><h3>🍽️ DAY 6 FOOD</h3><p>Morning: 3 eggs + avocado + banana | Lunch: Rice + chicken + spinach + avocado | After: Milk + groundnuts + 2 eggs | Water: 8 glasses. 6 days clean!</p></div>
+<div style="text-align:center;"><p id="finish-d6" style="display:none;color:#00ff88;font-weight:bold;">🎉 DAY 6 COMPLETE! Beast!</p><a class="btn" href="https://wa.me/254746432195?text=Dragon, Day 6 DONE">SEND TO EVAN →</a><a class="btn2" href="#" onclick="showPage('d7',document.querySelectorAll('nav button')[7]);return false;">DAY 7 FINAL →</a></div></div></div>
+
+<!-- ============ DAY 7 ============ -->
+<div id="d7" class="page t-d7"><div class="center"><h1>DAY 7<br><span>MIRROR DAY 👑</span></h1><p>Look In The Mirror. That's Not The Same Person.</p><img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=800" style="border:2px solid #ffcc00;"><div class="progress"><div class="bar" id="bar-d7"></div></div><p id="prog-d7">Progress: 0 / 5 Done</p></div><div style="max-width:700px;margin:auto;">
+<div class="card" id="d7c1"><label><input type="checkbox" onchange="checkDay('d7')"> <div><b>1. MIRROR CHECK - Take Day 7 Photo</b><p>Compare to Day 1. Belly flatter? Chest tighter? Confidence higher?</p></div></label></div>
+<div class="card" id="d7c2"><label><input type="checkbox" onchange="checkDay('d7')"> <div><b>2. VICTORY CIRCUIT - Push 15 + Squat 20 + Crunch 20 + Plank 45 Sec</b></div></label></div>
+<div class="card" id="d7c3"><label><input type="checkbox" onchange="checkDay('d7')"> <div><b>3. WRITE YOUR STORY - How did you feel Day 1 vs Now?</b></div></label></div>
+<div class="card" id="d7c4"><label><input type="checkbox" onchange="checkDay('d7')"> <div><b>4. TAKE DRAGON PLEDGE</b><p>"I promise to train like a Dragon. No excuses. No quitting."</p></div></label></div>
+<div class="card" id="d7c5"><label><input type="checkbox" onchange="checkDay('d7')"> <div><b>5. INSPIRE ONE FRIEND - Send them this challenge</b></div></label></div>
+<div class="goldBox"><h2>🐉 CONGRATULATIONS DRAGON!</h2><p style="margin:10px 0;"><b>1 WEEK AND YOUR BODY IS ALREADY IMPROVED.</b><br>You proved it. You didn't quit.</p><a class="btnGold" href="https://wa.me/254746432195?text=Hi Dragon! I finished Day 7! I want to join Dragon Army!" style="background:#000;color:#ffcc00;">JOIN DRAGON ARMY →</a><p style="font-size:13px;margin-top:10px;">WhatsApp: 0746 432 195 | Email: evancenyakindah@gmail.com</p></div>
+<div class="card"><h3>💌 Send Evan Your Transformation</h3><input id="cName" placeholder="Your Name"><input id="cFeel" placeholder="How do you feel now?"><textarea id="cMsg" placeholder="Your Day 7 story..."></textarea><a class="btn" href="#" onclick="sendMsg();return false;">SEND MY STORY →</a></div>
+<div style="text-align:center;"><p id="finish-d7" style="display:none;color:#00ff88;font-weight:bold;font-size:20px;">🎉 7 DAYS COMPLETE! YOU ARE A DRAGON!</p><a class="btn2" href="#" onclick="showPage('home',document.querySelectorAll('nav button')[0]);return false;">← BACK TO HOME</a><p style="color:#777;font-size:13px;margin-top:10px;">© EVAN THE DRAGON - The Only Dragon With Six Packs ❤️</p></div></div></div>
+
+<script>
+function showPage(id,btn){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+  if(btn) btn.classList.add('active');
+  window.scrollTo(0,0);
+}
+function checkDay(day){
+  let page=document.getElementById(day);
+  let boxes=page.querySelectorAll('input[type=checkbox]');
+  let done=0;
+  boxes.forEach((b,i)=>{
+    let card=document.getElementById(day+'c'+(i+1));
+    if(b.checked){done++; if(card) card.classList.add('done');}
+    else if(card) card.classList.remove('done');
+  });
+  document.getElementById('bar-'+day).style.width=(done/boxes.length*100)+'%';
+  document.getElementById('prog-'+day).innerText='Progress: '+done+' / '+boxes.length+' Done';
+  if(done===boxes.length) document.getElementById('finish-'+day).style.display='block';
+}
+function sendMsg(){
+  var n=document.getElementById('cName').value; var f=document.getElementById('cFeel').value; var m=document.getElementById('cMsg').value;
+  window.open("https://wa.me/254746432195?text=Hi Dragon! I finished Day 7!%0A Name: "+n+"%0A I feel: "+f+"%0A Story: "+m,"_blank");
+}
+</script>
+</body>
+</html>
